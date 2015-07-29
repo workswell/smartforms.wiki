@@ -9,8 +9,9 @@ Basic goals:
 
 Form builder:
 
-1. Template
+1. Template (Natural Language / Traditional)
 1. Drag & drop
 1. Export html (and js)
 1. Preview and print
+1. Paging
 
